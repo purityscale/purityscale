@@ -1,7 +1,7 @@
 <div id="header" align="center">
   
 [ata](https://planets.atabook.org/) ㅤ [color my tree](https://colormytree.me/2026/01M8WG210D85JKP2MNZEW216P4)
-<p align="center"><img src="https://files.catbox.moe/c545c0.png"/>
+<p align="center"><img src="https://files.catbox.moe/lihnx2.png"/>
 
 
 <!--
