@@ -12,7 +12,7 @@
   </table>
 <table>
   <tr>
- <td width="305"/>   ்۪۪ <img src="https://files.catbox.moe/z7s6sp.png"/> ｡ ⑅ ⑅ ⑅   ㅤ ㅤ ㅤㅤ <img src="https://files.catbox.moe/695j7q.webp"/> (ˊᵒ̴̶̷̤ ꇴ ᵒ̴̶̷̤ˋ)<br>  ㅤ ㅤ mo <sub>or</sub> elio<img align="right" width="100" src="https://files.catbox.moe/5lool6.webp"/><br> he/she ㅤ⑅ ◞ ྀི ㅤ20˳˳ㅤ<br>   ㅤ<img width="110"src="https://files.catbox.moe/m9tely.png"/><br>ㅤunder 17 limit int<br>ㅤotherwise no dni<br><a href="https://listography.com/danmei"> more info </a> ㅤ <a href="https://x.com/ddkeonhee/status/2131414290683121886"> art creds</a>
+ <td width="305"/>   ்۪۪ <img src="https://files.catbox.moe/z7s6sp.png"/> ｡ ⑅ ⑅ ⑅   ㅤ ㅤ ㅤㅤ <img src="https://files.catbox.moe/695j7q.webp"/> (ˊᵒ̴̶̷̤ ꇴ ᵒ̴̶̷̤ˋ)<br>  ㅤ ㅤ mo <sub>or</sub> elio<img align="right" width="100" src="https://files.catbox.moe/5lool6.webp"/><br> he/him ㅤ⑅ ◞ ྀི ㅤ20˳˳ㅤ<br>   ㅤ<img width="110"src="https://files.catbox.moe/m9tely.png"/><br>ㅤunder 17 limit int<br>ㅤotherwise no dni<br><a href="https://listography.com/danmei"> more info </a> ㅤ <a href="https://x.com/ddkeonhee/status/2131414290683121886"> art creds</a>
   </tr>
 </table>
 <img width="270"src="https://files.catbox.moe/epo5tl.png"/>
